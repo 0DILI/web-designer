@@ -33,7 +33,8 @@
 
           <div class="flex hire gap-12 items-center">
             <a
-              href=""
+              href="mailto:samuelodili12@gmail.com"
+              target="_blank"
               class="bg-white text-purple text-sm font-extrabold block px-5 rounded-[64px] py-3"
               >HIRE ME NOW</a
             >
@@ -164,10 +165,6 @@
           <h4 class="text-[21px] text-white font-bold text-center">
             Bizbudd AI
           </h4>
-          <p class="text-center">
-            Bizbudd is a cutting-edge SaaS web app that leverages AI for
-            business insights harnessing the power of multiple AI engines.
-          </p>
         </span>
         <div class="flex flex-wrap justify-center gap-3 mt-3">
           <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
@@ -224,10 +221,6 @@
           <h4 class="text-[21px] text-white font-bold text-center">
             Iceleraite
           </h4>
-          <p class="text-center">
-            The project aimed to develop an AI-powered app to accelerate the
-            growth of 13 ready-to-profit agencies
-          </p>
         </span>
         <div class="flex flex-wrap justify-center gap-3 mt-3">
           <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
@@ -284,10 +277,6 @@
           <h4 class="text-[21px] text-white font-bold text-center">
             Smartbloks
           </h4>
-          <p class="text-center">
-            Website for Smartbloks a platform that empowers users to build,
-            learn, and grow with innovative AI-powered tools and resources."
-          </p>
         </span>
         <div class="flex flex-wrap justify-center gap-3 mt-3">
           <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
@@ -303,7 +292,7 @@
 
       <!-- PROJECT4 -->
       <div>
-        <a href="https://www.smartbloks.ai/" target="_blank">
+        <a href="https://bizbudd.ai/partners//" target="_blank">
           <div class="flex items-center justify-center">
             <swiper :navigation="true" :modules="modules" class="mySwiper">
               <swiper-slide>
@@ -344,10 +333,114 @@
           <h4 class="text-[21px] text-white font-bold text-center">
             Bizbudd-Landingpage
           </h4>
-          <p class="text-center">
-            A landing page for bizbudd a web app that leverages AI for business
-            insights harnessing the power of multiple AI engines
+        </span>
+        <div class="flex flex-wrap justify-center gap-3 mt-3">
+          <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
+            Wordpress
           </p>
+          <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
+            Elementor
+          </p>
+        </div>
+      </div>
+
+      <!-- PROJECT5 -->
+      <div>
+        <a href="https://help.smartbloks.ai/" target="_blank">
+          <div class="flex items-center justify-center">
+            <swiper :navigation="true" :modules="modules" class="mySwiper">
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-help.smartbloks.ai.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-help.smartbloks2.ai.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-help.smartbloks3.ai.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-help.smartbloks4.ai.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+            </swiper>
+          </div>
+        </a>
+        <span class="px-10 max-[401px]:px-1 block">
+          <h4 class="text-[21px] text-white font-bold text-center">
+            Smartbloks-help website
+          </h4>
+        </span>
+        <div class="flex flex-wrap justify-center gap-3 mt-3">
+          <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
+            Wordpress
+          </p>
+          <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
+            Elementor
+          </p>
+        </div>
+      </div>
+
+      <!-- PROJECT6 -->
+      <div>
+        <a href="https://verifiedhearing.com/" target="_blank">
+          <div class="flex items-center justify-center">
+            <swiper :navigation="true" :modules="modules" class="mySwiper">
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-verifiedhearing.com.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-verifiedhearing2.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-verifiedhearing3.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+
+              <swiper-slide>
+                <img
+                  src="../public/images/Macbook-Air-verifiedhearing4.png"
+                  alt=""
+                  class="p-4 test"
+                />
+              </swiper-slide>
+            </swiper>
+          </div>
+        </a>
+        <span class="px-10 max-[401px]:px-1 block">
+          <h4 class="text-[21px] text-white font-bold text-center">
+            Verifiedhearing
+          </h4>
         </span>
         <div class="flex flex-wrap justify-center gap-3 mt-3">
           <p class="bg-[#62606F] text-white rounded-full text-sm px-4">
@@ -367,19 +460,19 @@ import Navbar from './components/Navbar.vue';
 </script> -->
 
 <script>
-import Navbar from './components/Navbar.vue';
+import Navbar from "./components/Navbar.vue";
 // Import Swiper Vue.js components
-import { Swiper, SwiperSlide } from 'swiper/vue';
+import { Swiper, SwiperSlide } from "swiper/vue";
 
 // Import Swiper styles
-import 'swiper/css';
+import "swiper/css";
 
-import 'swiper/css/navigation';
+import "swiper/css/navigation";
 
-import './assets/main.css';
+import "./assets/main.css";
 
 // import required modules
-import { Navigation } from 'swiper/modules';
+import { Navigation } from "swiper/modules";
 
 export default {
   components: {

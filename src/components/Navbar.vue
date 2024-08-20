@@ -35,7 +35,8 @@
             <a
               href="#"
               class="block py-2 px-3 text-white text-sm font-bold md:p-0"
-              >HOME</a
+            >
+              About me</a
             >
           </li>
 
@@ -43,7 +44,7 @@
             <a
               href="#"
               class="block py-2 px-3 text-white text-sm font-bold md:p-0"
-              >ABOUT</a
+              >Projects</a
             >
           </li>
 
@@ -73,7 +74,8 @@
 
           <li class="max-[767px]:py-1">
             <a
-              href=""
+              href="../../public/images/samuelodili.pdf"
+              download="samuelodili.pdf"
               class="bg-white text-purple text-sm font-extrabold block px-5 rounded-[64px] py-3"
               >Download Cv</a
             >
