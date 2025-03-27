@@ -51,7 +51,7 @@
           <li class="max-[767px]:py-1">
             <a
               href="../../public/images/OdiliSamuelResume.pdf"
-              download="samuelodili.pdf"
+              download="OdiliSamuelResume.pdf"
               class="bg-white text-purple text-sm font-extrabold block px-5 rounded-[64px] py-3"
               >Download Cv</a
             >
