@@ -1,5 +1,5 @@
 <template>
-  <nav data-aos="fade-down" data-aos-duration="1300" class="">
+  <nav data-aos="fade-down" data-aos-duration="1300" class="scroll-smooth">
     <div class="max-width flex flex-wrap items-center justify-between">
       <h1 class="text-white font-bold text-xl">Sammy</h1>
       <button
@@ -33,7 +33,7 @@
         >
           <li>
             <a
-              href="#"
+              href="#about"
               class="block py-2 px-3 text-white text-sm font-bold md:p-0"
             >
               About me</a
@@ -42,7 +42,7 @@
 
           <li class="max-[767px]:py-1">
             <a
-              href="#"
+              href="#projects"
               class="block py-2 px-3 text-white text-sm font-bold md:p-0"
               >Projects</a
             >
@@ -50,31 +50,7 @@
 
           <li class="max-[767px]:py-1">
             <a
-              href="#"
-              class="block py-2 px-3 text-white text-sm font-bold md:p-0"
-              >SERVICES</a
-            >
-          </li>
-
-          <li class="max-[767px]:py-1">
-            <a
-              href="#"
-              class="block py-2 px-3 text-white text-sm font-bold md:p-0"
-              >PROJECTS</a
-            >
-          </li>
-
-          <li class="max-[767px]:py-1">
-            <a
-              href="#"
-              class="block py-2 px-3 text-white text-sm font-bold md:p-0"
-              >PROJECTS</a
-            >
-          </li>
-
-          <li class="max-[767px]:py-1">
-            <a
-              href="../../public/images/samuelodili.pdf"
+              href="../../public/images/OdiliSamuelResume.pdf"
               download="samuelodili.pdf"
               class="bg-white text-purple text-sm font-extrabold block px-5 rounded-[64px] py-3"
               >Download Cv</a
