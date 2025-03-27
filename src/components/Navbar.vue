@@ -1,7 +1,7 @@
 <template>
   <nav data-aos="fade-down" data-aos-duration="1300" class="scroll-smooth">
     <div class="max-width flex flex-wrap items-center justify-between">
-      <h1 class="text-white font-bold text-xl">Sammy</h1>
+      <h1 class="text-white font-bold text-xl">Samuel</h1>
       <button
         data-collapse-toggle="navbar-default"
         type="button"
