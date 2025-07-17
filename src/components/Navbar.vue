@@ -49,11 +49,18 @@
           </li>
 
           <li class="max-[767px]:py-1">
-            <a
+            <!-- <a
               href="../../public/images/OdiliSamuelResume.pdf"
               download="OdiliSamuelResume.pdf"
               class="bg-white text-purple text-sm font-extrabold block px-5 rounded-[64px] py-3"
               >Download Cv</a
+            > -->
+            <a
+              href="../../public/images/SamuelOdiliResume.pdf"
+              class="bg-white text-purple text-sm font-extrabold block px-5 rounded-[64px] py-3"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My CV</a
             >
           </li>
         </ul>
